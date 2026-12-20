@@ -1,0 +1,5 @@
+Read AGENTS.md and DESIGN.md in this VaultCore checkout. Start the Windows feasibility study using synthetic fixtures only. Confirm that the workspace is isolated. Inventory prerequisites and write down the trust boundaries. Test the lowest-risk baseline first, then work through T1-T6. Continue independent experiments if an optional tool is absent.
+
+Use the public Framefind snapshot in reference [8] only as a read-only integration reference. Keep the main library reader separate from Option C, the encrypted ComfyUI job workspace. Demonstrate independent recovery. Do not touch personal media, production services, existing ComfyUI directories or actual libraries.
+
+Use docs/REPORT.template.md for a local REPORT.md and docs/decisions/0000-template.md for a decision record. Record measurements, failures, blocked tests and reproduction steps. Keep raw artifacts under .local/ in a unique run folder. Do not publish, push, migrate real data or start production integration. Finish with a recommendation and the smallest useful next experiment.
